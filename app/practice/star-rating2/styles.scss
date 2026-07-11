@@ -1,0 +1,31 @@
+.star-rating {
+    margin: 48px;
+    display: inline-flex;
+    gap: 6px;
+    cursor: pointer;
+
+    .star {
+        position: relative;
+        color: #ccc;
+        cursor: pointer;
+        transition: color 0.2s ease, transform 0.1s ease;
+
+        &.full {
+            color: #f5b301;
+        }
+
+        &.half {
+            background: linear-gradient(90deg, #f5b301 50%, #ccc 50%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        &:hover {
+            transform: scale(1.2);
+        }
+
+        &.filled {
+            color: #f5b301;
+        }
+    }
+}

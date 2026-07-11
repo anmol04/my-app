@@ -1,0 +1,63 @@
+.main-container {
+    padding: 48px;
+    display: flex;
+    gap: 12px;
+
+    .button {
+        padding: 8px 12px;
+        border: 1px solid sienna;
+        border-radius: 16px;
+    }
+}
+
+.toast-container {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    display: flex;
+    flex-direction: column;;
+    gap: 16px;
+    z-index: 1000;
+}
+
+.toast {
+    width: 200px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    button {
+        cursor: pointer;
+    }
+}
+
+.toast-success {
+  background: #28a745;
+}
+
+.toast-error {
+  background: #dc3545;
+}
+
+.toast-info {
+  background: #17a2b8;
+}
+
+.toast-warning {
+  background: #ffc107;
+  color: black;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}

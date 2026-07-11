@@ -1,0 +1,55 @@
+.accordion {
+  width: 400px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  color: black;
+
+  .accordion-item {
+    border-bottom: 1px solid #eee;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  .accordion-header {
+    width: 100%;
+    padding: 16px;
+    text-align: left;
+    background: #f9f9f9;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &:hover {
+      background: #f1f1f1;
+    }
+  }
+
+  .arrow {
+    transition: transform 0.3s ease;
+
+    &::before {
+      content: "▶";
+      display: inline-block;
+    }
+
+    &.open {
+      transform: rotate(90deg);
+    }
+  }
+
+  .accordion-content {
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .accordion-body {
+    padding: 16px;
+    background: white;
+  }
+}

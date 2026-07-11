@@ -1,0 +1,58 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    .traffic-light {
+        width: 100px;
+        padding: 16px;
+        margin: 48px;
+        background: #cbbfbf22;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+        .light {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            opacity: 0.3;
+            transition: opacity 0.3s ease, transform 0.2s;
+
+            &.active {
+                opacity: 1;
+                transform: scale(1.1);
+            }
+
+            &.red {
+                background-color: red;
+            }
+
+            &.yellow {
+                background-color: yellow;
+            }
+
+            &.green {
+                background-color: green;
+            }
+        }
+    }
+
+    .buttons {
+        display: flex;
+        gap: 16px;
+
+        button {
+            cursor: pointer;
+            width: 64px;
+            border-radius: 8px;
+            padding: 8px;
+            border: 1px solid purple;
+
+            &:active {
+                color: red;
+            }
+        }
+    }
+
+}
